@@ -146,3 +146,12 @@ xq --auto --speed 0.4
 - **Windows 终端显示错位或无颜色？** 请使用 **Windows Terminal**（Win11 自带），推荐窗口尺寸不小于 92×28。
 - **macOS 提示“无法验证开发者”？** 使用上方一键安装脚本会自动处理；手动解压请执行 `xattr -d com.apple.quarantine ./xq`。
 - **如何卸载？** macOS/Linux 删除 `~/.local/bin/xq`，Windows 删除 `%LOCALAPPDATA%\xq` 目录即可。
+
+---
+
+## 许可证
+
+- **游戏本体与预编译程序（Releases 中的 `xq` / `xq.exe`）**：免费闭源许可（Copyright © 2026 `tui-game`，All Rights Reserved）。仅供个人免费非商业使用，未经书面授权禁止商用、二次分发或逆向反编译。
+- **安装脚本（`install.sh`、`install.ps1`）**：遵循 **MIT License**，可自由查阅、修改与分发。
+
+完整条款请参阅 [LICENSE](LICENSE)。

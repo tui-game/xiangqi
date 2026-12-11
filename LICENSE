@@ -1,0 +1,109 @@
+Terminal Xiangqi (终端中国象棋) Software License
+
+Copyright (c) 2026 tui-game. All rights reserved.
+
+This repository distributes installer scripts, documentation, media assets, and
+prebuilt binaries (via GitHub Releases) for Terminal Xiangqi (`xq` / `xq.exe`).
+Different license terms apply to each part as set out below.
+
+================================================================================
+1. Prebuilt Binaries & Game Software (Freeware — All Rights Reserved)
+================================================================================
+
+This section applies to the Terminal Xiangqi (`xq` / `xq.exe`) executable
+binaries, release archives, bundled audio/assets, and related software
+distributed through the GitHub Releases of `https://github.com/tui-game/xiangqi`
+("the Software").
+
+1.1 Grant of License
+Subject to the terms of this License, tui-game grants you a limited, personal,
+non-exclusive, non-transferable, revocable, royalty-free license to download,
+install, and run the Software solely for personal, non-commercial use
+(including playing solo, local PvP, hosting LAN games, or running a private
+self-hosted lobby for personal non-commercial play).
+
+1.2 Restrictions
+Unless expressly authorized in writing by tui-game, you may NOT:
+  (a) Use the Software for any commercial purpose, including selling, renting,
+      leasing, sublicensing, or monetizing access to the Software or hosted
+      game lobbies;
+  (b) Redistribute, repackage, mirror, or re-host the Software binaries
+      (whether modified or unmodified) on third-party sites or package
+      registries without prior written permission (sharing links to the
+      official repository or GitHub Releases page is permitted);
+  (c) Modify, adapt, translate, reverse engineer, decompile, disassemble, or
+      attempt to derive the source code of the Software, except to the extent
+      expressly permitted by applicable law;
+  (d) Remove, obscure, or alter any copyright, trademark, or other proprietary
+      notices included in or displayed by the Software.
+
+1.3 Ownership
+All right, title, and interest in and to the Software, including its source
+code and all associated intellectual property rights, remain the exclusive
+property of tui-game. No source code license is granted under this section.
+
+1.4 Online Services
+Access to the official online matchmaking/relay service (`tui-game.me`) is
+provided on a best-effort, "as available" basis without any uptime guarantee
+and may be modified, rate-limited, or discontinued at any time without prior
+notice.
+
+1.5 Disclaimer of Warranty & Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+TUI-GAME OR ITS CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING IN ANY WAY OUT OF THE USE
+OF OR INABILITY TO USE THE SOFTWARE.
+
+================================================================================
+2. Installer Scripts (`install.sh`, `install.ps1`) — MIT License
+================================================================================
+
+Copyright (c) 2026 tui-game
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the installer scripts (`install.sh`, `install.ps1`) in this repository, to
+deal in them without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the scripts, and to permit persons to whom the scripts are furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the scripts.
+
+THE SCRIPTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SCRIPTS OR THE USE OR OTHER DEALINGS IN THE
+SCRIPTS.
+
+================================================================================
+3. Documentation & Media Assets (`README.md`, `assets/`)
+================================================================================
+
+Copyright (c) 2026 tui-game. All rights reserved.
+
+You may view and share screenshots or links to this repository for
+non-commercial introduction, review, or discussion with attribution to
+https://github.com/tui-game/xiangqi.
+
+================================================================================
+中文说明（仅供参考，如有歧义以英文条款为准）
+================================================================================
+
+1. 预编译程序与游戏本体（Releases 中分发的 `xq` / `xq.exe`）
+   - 版权归 tui-game 所有，保留所有权利（不授予源码许可）。
+   - 免费授权个人用于非商业娱乐使用（包括单机、本地双人、局域网联机及个人非商业自建大厅）。
+   - 未经书面授权，禁止用于商业用途、二次打包/镜像再分发（允许分享官方仓库及 Releases
+     链接）、修改、反编译或逆向工程，亦不得移除版权标识。
+   - 软件按“现状”提供，不附带任何明示或暗示的担保；官方联机服务（`tui-game.me`）
+     按现状尽力提供，不承诺永久可用性。
+
+2. 安装脚本（`install.sh`、`install.ps1`）
+   - 采用 MIT License 开源，在保留版权与许可声明的前提下可自由查阅、使用、修改与分发。
+
+3. 文档与演示素材（`README.md`、`assets/`）
+   - 版权归 tui-game 所有；在注明出处并链接至本仓库的前提下，允许用于非商业介绍与分享。
